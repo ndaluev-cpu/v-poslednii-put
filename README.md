@@ -107,3 +107,24 @@ v-poslednii-put/
     ├── search-empty.png
     └── search-query.png
     Важно: при деплое необходимо сохранить структуру папок, особенно папку assets/ — иначе изображения и иконки не загрузятся.
+```
+Запуск локально
+Поскольку поиск использует URLSearchParams и history.replaceState, страницу нужно открывать через локальный HTTP-сервер, а не через file://.
+
+Вариант 1 — Python (встроенный модуль)
+bash
+python -m http.server 8000
+Затем откройте: http://localhost:8000
+
+Вариант 2 — VS Code + Live Server
+Установите расширение Live Server в VS Code.
+
+Откройте папку проекта.
+
+Правой кнопкой на index.html → Open with Live Server.
+
+Вариант 3 — Node.js (если установлен)
+bash
+npx serve .
+Требования к ОС: Windows, macOS, Linux — любой, где можно запустить локальный HTTP-сервер.
+ 
